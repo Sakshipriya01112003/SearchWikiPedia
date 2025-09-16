@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wiki Search - Modern Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header-container">
+            <h1>Search Wikipedia</h1>
+            <button id="theme-toggler">🌙 Dark</button>
+        </header>
+
+        <form id="search-form">
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Search for anything on Wikipedia..."
+                autocomplete="off"
+            />
+            <button type="submit">🔍 Search</button>
+        </form>
+
+        <div id="search-results"></div>
+    </div>
+</body>
+</html>
